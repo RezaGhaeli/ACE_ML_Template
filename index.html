@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The ACE Prompting Template for ML Cases</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #4F46E5, #3B82F6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        code {
+            background-color: #e5e7eb;
+            color: #1f2937;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+        pre code {
+            display: block;
+            padding: 1.5rem;
+            background-color: #1F2937; /* A darker background for code blocks */
+            color: #E5E7EB; /* Lighter text for contrast */
+            border-radius: 0.5rem;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-900">The ACE Prompting Template</h1>
+            <p class="text-sm text-gray-600">A Structured Framework for Machine Learning Cases</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12 md:py-16">
+
+        <!-- Introduction -->
+        <section class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Master Machine Learning with <span class="gradient-text">ACE</span></h2>
+            <p class="max-w-3xl mx-auto text-lg text-gray-600">
+                The ACE (Assign, Construct, Evaluate) template provides a structured way to build prompts for ML exercises, ensuring clarity and guiding students to produce high-quality, reproducible code.
+            </p>
+        </section>
+
+        <!-- The Template Sections -->
+        <section id="template" class="mb-20">
+            <h3 class="text-3xl font-bold text-center mb-12">The Template Breakdown</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Part 1: ASSIGN -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full p-3 mr-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+                        </div>
+                        <h4 class="text-2xl font-bold">Part 1: Assign</h4>
+                    </div>
+                    <p class="text-gray-600 mb-4">Define the goal and prepare the environment.</p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li><strong>Task:</strong> Your task is to <code>[Verb]</code> a model to <code>[Objective]</code>.</li>
+                        <li><strong>Setup:</strong> Import necessary libraries like <code>pandas</code>, <code>scikit-learn</code>, etc.</li>
+                        <li><strong>Modules:</strong> Specifically import <code>[List of modules]</code>.</li>
+                    </ul>
+                </div>
+                <!-- Part 2: CONSTRUCT -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 text-blue-600 rounded-full p-3 mr-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                        </div>
+                        <h4 class="text-2xl font-bold">Part 2: Construct</h4>
+                    </div>
+                    <p class="text-gray-600 mb-4">Follow a step-by-step plan to build the model.</p>
+                    <ol class="list-decimal list-inside space-y-3 text-gray-700">
+                        <li><strong>Load Data:</strong> Load <code>[Dataset Name]</code> and inspect with <code>.head()</code>, <code>.info()</code>.</li>
+                        <li><strong>EDA & Preprocessing:</strong> Separate features (X) and target (y), visualize, handle missing values, and encode categorical data.</li>
+                        <li><strong>Splitting & Scaling:</strong> Split into train/test sets (e.g., 80/20) and apply <code>[Scaling Method]</code>.</li>
+                        <li><strong>Model Training:</strong> Initialize and <code>fit()</code> the <code>[Model Name]</code>.</li>
+                    </ol>
+                </div>
+                <!-- Part 3: EVALUATE -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 text-green-600 rounded-full p-3 mr-4">
+                             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                        </div>
+                        <h4 class="text-2xl font-bold">Part 3: Evaluate</h4>
+                    </div>
+                    <p class="text-gray-600 mb-4">Measure performance and analyze the results.</p>
+                     <ul class="space-y-3 text-gray-700">
+                        <li><strong>Prediction:</strong> Make predictions on the test set.</li>
+                        <li><strong>Metrics:</strong> Calculate and print relevant metrics like <code>[Accuracy, MSE, R²]</code>.</li>
+                        <li><strong>Interpretation:</strong> (Optional) Display <code>[feature importances, coefficients]</code>.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Examples Section -->
+        <section id="examples">
+            <h3 class="text-3xl font-bold text-center mb-12">Examples in Action</h3>
+            <div class="space-y-12">
+
+                <!-- Example 1: Classification -->
+                <div class="bg-white rounded-xl shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold mb-2">Example 1: Classification (Titanic Survival)</h4>
+                        <p class="text-gray-600 mb-6">An assembled prompt for a classification task.</p>
+                        <pre><code>Your task is to build a model to predict passenger survival on the Titanic.
+Start by writing a Python script to import pandas, seaborn, and scikit-learn modules like train_test_split, LogisticRegression, StandardScaler, SimpleImputer, and accuracy_score.
+
+Then, perform the following steps:
+1. Load Data: Load the titanic dataset from seaborn's built-in datasets (sns.load_dataset('titanic')). Display its .head() and .info().
+2. EDA & Preprocessing:
+   - Select features ['pclass', 'sex', 'age', 'sibsp', 'parch', 'fare'] for X and 'survived' for the target y.
+   - Visualize the distribution of the 'survived' column using a countplot.
+   - Handle missing values in the 'age' column by filling with the median.
+   - Encode the 'sex' feature using pd.get_dummies(drop_first=True).
+3. Data Splitting & Scaling:
+   - Split the data into 80% training and 20% testing sets with random_state=42.
+   - Apply StandardScaler to the numerical features. Fit and transform the training set, but only transform the test set.
+4. Model Training: Initialize and train a LogisticRegression model.
+
+Finally, evaluate the model's performance:
+- Prediction: Make predictions on the test set.
+- Metrics: Calculate and print the Accuracy and show the Classification Report.</code></pre>
+                    </div>
+                </div>
+
+                <!-- Example 2: Regression -->
+                <div class="bg-white rounded-xl shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold mb-2">Example 2: Regression (California Housing)</h4>
+                        <p class="text-gray-600 mb-6">An assembled prompt for a regression task.</p>
+                        <pre><code>Your task is to create a model to forecast median house values in California.
+Start by importing pandas, scikit-learn, and specifically the fetch_california_housing, train_test_split, RandomForestRegressor, mean_squared_error, and r2_score modules.
+
+Then, perform the following steps:
+1. Load Data: Load the California Housing dataset from scikit-learn. Create a pandas DataFrame from it and display .head() and .describe().
+2. EDA & Preprocessing: Separate the data into features (X) and the target (y).
+3. Data Splitting: Split the data into 80% training and 20% testing sets with random_state=42.
+4. Model Training:
+   - Initialize a RandomForestRegressor(random_state=42) model.
+   - Train the model on the training data.
+
+Finally, evaluate the model's performance:
+- Prediction: Make predictions on the test set.
+- Metrics: Calculate and print the Root Mean Squared Error (RMSE) and the R-squared (R²) score.
+- Interpretation: Display the top 5 feature importances from the trained model.</code></pre>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-16">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p>&copy; 2025 Reza Ghaeli. ACE Prompting Template. All Rights Reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">A valuable tool for teaching and learning Machine Learning.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
